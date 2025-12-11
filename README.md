@@ -164,8 +164,8 @@ SELECT (Read Data):-
     
 | Command                             | Meaning                               |
 | ----------------------------------- | ------------------------------------- |
-| `CREATE VIEW viewname AS SELECT...` --> Creates a virtual table using SELECT. |
-| `DROP VIEW viewname;`               --> Deletes the view.                     |
+| `CREATE VIEW viewname AS SELECT...` --> Creates a virtual table using SELECT|
+| `DROP VIEW viewname;`               --> Deletes the view.                   |
 
 13. User & Privilege Commands:-
 
